@@ -4,10 +4,10 @@
   <!-- Basics -->
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="Sam Tran — Software Engineering graduate. Full-stack (Flask/React/Laravel), Python automation, databases, cloud deployment." />
+  <meta name="description" content="Sam Tran, MSc Cybersecurity and Artificial Intelligence student and BEng Software Engineering graduate. Portfolio of applied machine learning, NLP and full-stack development projects." />
   <meta name="author" content="Sam Tran" />
 
-  <title>Sam Tran | Portfolio</title>
+  <title>Sam Tran | AI, Cybersecurity &amp; Software Engineering</title>
 
   <!-- Optional favicon (keep if you have it) -->
   <link rel="icon" type="image/png" href="assets/logo/favicon.png" />
@@ -74,7 +74,8 @@
     }
     .hero .lead{
       color: var(--muted);
-      max-width: 52rem;
+      max-width: 46rem;
+      line-height: 1.75;
     }
 
     .pill{
@@ -90,7 +91,7 @@
     }
 
     .btn-accent{
-      background: linear-gradient(90deg, var(--accent), var(--accent2));
+      background: linear-gradient(90deg, #7b23b5, #9320b6);
       border: 0;
       color: #fff;
       font-weight: 600;
@@ -112,16 +113,19 @@
     }
 
     .section{
-      padding: 3.25rem 0;
+      padding: 3rem 0;
+      scroll-margin-top: 4.6rem;
     }
     .section-title{
       font-weight: 700;
       letter-spacing: .2px;
+      margin-bottom: .45rem;
     }
     .section-subtitle{
       color: var(--muted);
-      margin-top: .4rem;
+      margin: .4rem 0 1rem;
       max-width: 55rem;
+      line-height: 1.65;
     }
 
     .card-glass{
@@ -148,7 +152,9 @@
     .project-img{
       width: 100%;
       height: 180px;
-      object-fit: cover;
+      object-fit: contain;
+      padding: 8px;
+      background: #101524;
       border-top-left-radius: 16px;
       border-top-right-radius: 16px;
       border-bottom: 1px solid rgba(255,255,255,.10);
@@ -170,7 +176,7 @@
     }
 
     .case-visual {
-      min-height: 174px;
+      min-height: 180px;
       padding: 22px 16px;
       display: flex;
       align-items: center;
@@ -185,6 +191,41 @@
     .case-visual i { font-size: 28px; color: #d8b5ff; }
     .case-visual .case-flow { font-size: .83rem; color: #e5d6f5; }
     .case-visual small { text-transform: uppercase; letter-spacing: .12em; font-size: .68rem; color: #d1b4ec; }
+
+    .project-card { display: flex; flex-direction: column; }
+    .project-card > .p-4 { display: flex; flex: 1; flex-direction: column; }
+    .project-card .project-actions { margin-top: auto; flex-wrap: wrap; }
+    .project-card h3 { line-height: 1.4; }
+    .project-card p { line-height: 1.6; }
+    .about-aside { line-height: 1.6; font-size: .93rem; }
+    .small-link { overflow-wrap: anywhere; }
+    .form-control {
+      background: #11192a;
+      color: var(--text);
+      border-color: rgba(255,255,255,.22);
+    }
+    .form-control:focus {
+      background: #141e30;
+      color: #fff;
+      border-color: #be84ff;
+      box-shadow: 0 0 0 .2rem rgba(182,54,255,.20);
+    }
+    a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible {
+      outline: 2px solid #e4c8ff;
+      outline-offset: 3px;
+    }
+    @media (max-width: 575.98px) {
+      .hero { padding: 5.5rem 0 2rem; }
+      .hero h1 { font-size: 2.65rem; }
+      .hero .lead { font-size: 1.06rem; }
+      .section { padding: 2.25rem 0; }
+      .hero-actions > a { width: 100%; }
+      .hero-actions { gap: .65rem !important; }
+      .project-card > .p-4, .contact-card { padding: 1.15rem !important; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; transition-duration: 0s !important; }
+    }
   </style>
 </head>
 
@@ -213,9 +254,9 @@
         </ul>
 
         <div class="d-flex gap-2 ms-lg-3">
-          <!-- Keep this path. Put your PDF here: /assets/download/resume-web.pdf -->
+          <!-- Public CV PDF -->
           <a class="btn btn-sm btn-outline-glow" href="/assets/download/resume-web.pdf" target="_blank" rel="noopener">
-            <i class="bi bi-file-earmark-text me-1"></i> Resume
+            <i class="bi bi-file-earmark-text me-1"></i> View CV
           </a>
         </div>
       </div>
@@ -228,28 +269,26 @@
       <div class="row align-items-center g-4">
         <div class="col-lg-8">
           <div class="d-flex flex-wrap gap-2 mb-3">
-            <span class="pill"><i class="bi bi-code-slash"></i> Full-stack</span>
-            <span class="pill"><i class="bi bi-braces"></i> Python automation</span>
-            <span class="pill"><i class="bi bi-database"></i> SQL & data</span>
-            <span class="pill"><i class="bi bi-cloud"></i> Cloud deployment</span>
+            <span class="pill"><i class="bi bi-graph-up-arrow" aria-hidden="true"></i> Applied AI &amp; ML</span>
+            <span class="pill"><i class="bi bi-code-slash" aria-hidden="true"></i> Full-stack engineering</span>
+            <span class="pill"><i class="bi bi-braces" aria-hidden="true"></i> Python &amp; data</span>
+            <span class="pill"><i class="bi bi-shield-check" aria-hidden="true"></i> Cybersecurity</span>
           </div>
 
           <h1 class="display-4 mb-3">
             Sam Tran
           </h1>
 
-          <p class="lead mb-4">
-            Software Engineering graduate specialising in Artificial Intelligence, Machine Learning, and full-stack development. Experienced in building AI-powered applications, RESTful APIs, cloud-based systems, and scalable web platforms using Python, Flask, React, Laravel, and Azure. Currently pursuing a Master's in Cybersecurity and Artificial Intelligence while expanding my expertise in secure software and intelligent systems.
-            
-            
+          <p class="lead mb-3">
+            I'm a Software Engineering graduate (2:1), now studying for an MSc in Cybersecurity and Artificial Intelligence at the University of Sheffield.
+            I enjoy building practical software that combines AI, data and useful interfaces. My projects range from semantic job matching and wearable-sensor classification to full-stack development and Python automation.
           </p>
 
-          <h4>Beyond Software</h4>
-          <p>Outside of software engineering, I enjoy travelling, volleyball, violin, and creating travel content that documents different cultures and experiences.</p>
+          <p class="muted mb-4">I'm looking for graduate opportunities in software engineering, AI and technology, with a particular interest in dependable, secure systems.</p>
 
-          <div class="d-flex flex-wrap gap-2">
+          <div class="d-flex flex-wrap gap-2 hero-actions">
             <a class="btn btn-accent btn-lg" href="/assets/download/resume-web.pdf" target="_blank" rel="noopener">
-              <i class="bi bi-file-earmark-arrow-down me-2"></i> View Resume (PDF)
+              <i class="bi bi-file-earmark-arrow-down me-2"></i> View CV (PDF)
             </a>
             <a class="btn btn-outline-glow btn-lg" href="https://github.com/SWE-SAM" target="_blank" rel="noopener">
               <i class="bi bi-github me-2"></i> GitHub
@@ -261,25 +300,24 @@
 
           <div class="divider"></div>
 
-          <p class="muted mb-0">
-            UK • Open to graduate and junior roles •
+          <p class="muted mb-3">
+            Based in the UK &bull; Open to graduate and junior roles &bull;
             <a class="small-link" href="mailto:officialsamtran@hotmail.com">officialsamtran@hotmail.com</a>
           </p>
+          <p class="muted about-aside mb-0">Outside of software engineering, I enjoy travelling, volleyball, playing the violin and creating travel content.</p>
         </div>
 
         <div class="col-lg-4">
           <div class="card-glass p-4">
-            <h2 class="h5 mb-3">Quick Facts</h2>
+            <h2 class="h5 mb-3">At a glance</h2>
             <ul class="list-unstyled mb-0">
-              <li class="mb-2"><i class="bi bi-check2-circle me-2"></i> Full-stack: FastAPI, Flask, React, Laravel</li>
-              <li class="mb-2"><i class="bi bi-check2-circle me-2"></i> Automation: Python, Selenium</li>
-              <li class="mb-2"><i class="bi bi-check2-circle me-2"></i> Databases: PostgreSQL / MySQL / SQL Server</li>
-              <li class="mb-2"><i class="bi bi-check2-circle me-2"></i> Tools: Git, Azure, Testing</li>
+              <li class="mb-3"><i class="bi bi-mortarboard me-2" aria-hidden="true"></i><strong>Education</strong><br><span class="muted">MSc Cybersecurity and AI, in progress; BEng 2:1</span></li>
+              <li class="mb-3"><i class="bi bi-cpu me-2" aria-hidden="true"></i><strong>AI and data</strong><br><span class="muted">Python, PyTorch, scikit-learn, NLP</span></li>
+              <li class="mb-3"><i class="bi bi-code-slash me-2" aria-hidden="true"></i><strong>Software</strong><br><span class="muted">FastAPI, Flask, React, SQL</span></li>
+              <li class="mb-0"><i class="bi bi-cloud me-2" aria-hidden="true"></i><strong>Engineering</strong><br><span class="muted">Git, Azure, unit testing, Agile</span></li>
             </ul>
 
             <div class="divider"></div>
-
-            <p class="muted mb-2"></p>
             <a class="btn btn-accent w-100" href="#projects">
               <i class="bi bi-lightning-charge me-2"></i> See Projects
             </a>
@@ -293,26 +331,24 @@
   <section id="projects" class="section">
     <div class="container">
       <h2 class="section-title">Projects</h2>
-      <p class="section-subtitle">
-        
-      </p>
+      <p class="section-subtitle">A selection of my individual work and collaborative projects, from applied AI to software engineering.</p>
 
-      <div class="row g-4 mt-2">
+      <div class="row g-4 mt-2 justify-content-center">
 
         <!-- Featured dissertation project -->
         <div class="col-md-6 col-lg-4">
-          <div class="card-glass h-100 overflow-hidden">
+          <div class="card-glass h-100 overflow-hidden project-card">
             <img class="project-img" src="assets/images/portfolio/job-matching-case-study.png" alt="AI job-matching platform case study: CV and job listings are embedded, compared and ranked">
             <div class="p-4">
               <h3 class="h5 mb-2">AI Job Matching Platform</h3>
-              <p class="muted mb-3">Undergraduate dissertation prototype comparing CV text with live UK vacancies using semantic embeddings and cosine similarity.</p>
+              <p class="muted mb-3">For my undergraduate dissertation, I built a full-stack prototype that ranks live UK vacancies against CV text using NLP embeddings and cosine similarity.</p>
               <div class="mb-3">
                 <span class="tag">Python</span>
                 <span class="tag">FastAPI</span>
                 <span class="tag">React</span>
                 <span class="tag">NLP</span>
               </div>
-              <div class="d-flex gap-2">
+              <div class="d-flex gap-2 project-actions">
                 <a class="btn btn-outline-glow btn-sm" href="https://github.com/SWE-SAM/ai-job-matching-platform" target="_blank" rel="noopener">
                   <i class="bi bi-github me-1"></i> Code
                 </a>
@@ -324,7 +360,7 @@
 
         <!-- MSc applied machine learning project -->
         <div class="col-md-6 col-lg-4">
-          <div class="card-glass h-100 overflow-hidden">
+          <div class="card-glass h-100 overflow-hidden project-card">
             <div class="case-visual" aria-label="Illustrative machine learning workflow"><small>MSc applied ML</small><i class="bi bi-graph-up-arrow" aria-hidden="true"></i><span class="case-flow">Features &rarr; Models &rarr; Evaluation</span></div>
             <div class="p-4">
               <h3 class="h5 mb-2">Applied Machine Learning (MSc)</h3>
@@ -341,67 +377,14 @@
           </div>
         </div>
 
-        <!-- Project 1 -->
+        <!-- Collaborative vision project -->
         <div class="col-md-6 col-lg-4">
-          <div class="card-glass h-100 overflow-hidden">
-            <!-- Replace image path with yours (optional) -->
-            <div class="case-visual" aria-label="Illustrative project workflow"><small>Collaborative project</small><i class="bi bi-boxes" aria-hidden="true"></i><span class="case-flow">Stock → Orders → Invoices</span></div>
-            <div class="p-4">
-              <h3 class="h5 mb-2">Inventory Management System</h3>
-              <p class="muted mb-3">
-                Collaborative inventory prototype with order tracking, dashboards and PDF invoices.
-              </p>
-              <div class="mb-3">
-                <span class="tag">Laravel</span>
-                <span class="tag">PHP</span>
-                <span class="tag">SQL</span>
-                <span class="tag">Bootstrap</span>
-              </div>
-              <div class="d-flex gap-2">
-                <a class="btn btn-outline-glow btn-sm" href="https://github.com/SWE-SAM/software-engineering-case-studies/blob/main/inventory-management.md" target="_blank" rel="noopener">
-                  <i class="bi bi-file-earmark-text me-1"></i> Case study
-                </a>
-                <!-- Add a live demo link if you have one -->
-                <!-- <a class="btn btn-accent btn-sm" href="https://your-demo-link" target="_blank" rel="noopener">
-                  <i class="bi bi-box-arrow-up-right me-1"></i> Demo
-                </a> -->
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Project 2 -->
-        <div class="col-md-6 col-lg-4">
-          <div class="card-glass h-100 overflow-hidden">
-            <div class="case-visual" aria-label="Illustrative project workflow"><small>Collaborative project</small><i class="bi bi-diagram-3" aria-hidden="true"></i><span class="case-flow">Record → Assign → Review</span></div>
-            <div class="p-4">
-              <h3 class="h5 mb-2">Complaint Management System (BaaS)</h3>
-              <p class="muted mb-3">
-                Collaborative software architecture prototype for complaint recording, assignment and review using React and Firebase.
-              </p>
-              <div class="mb-3">
-                <span class="tag">React</span>
-                <span class="tag">JavaScript</span>
-                <span class="tag">Firebase SDK</span>
-                <span class="tag">Node.JS</span>
-              </div>
-              <div class="d-flex gap-2">
-                <a class="btn btn-outline-glow btn-sm" href="https://github.com/SWE-SAM/software-engineering-case-studies/blob/main/complaint-management.md" target="_blank" rel="noopener">
-                  <i class="bi bi-file-earmark-text me-1"></i> Case study
-                </a>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Project 3 -->
-        <div class="col-md-6 col-lg-4">
-          <div class="card-glass h-100 overflow-hidden">
+          <div class="card-glass h-100 overflow-hidden project-card">
             <div class="case-visual" aria-label="Illustrative project workflow"><small>Collaborative project</small><i class="bi bi-image" aria-hidden="true"></i><span class="case-flow">Upload → Classify → Display</span></div>
             <div class="p-4">
               <h3 class="h5 mb-2">Animal Vision AI (API Integration)</h3>
               <p class="muted mb-3">
-                Collaborative vision API integration prototype to upload, classify and display image results. Not a diagnostic tool.
+                Collaborative industry project integrating Azure Custom Vision with a web interface for image upload, classification and result display. Not a diagnostic tool.
               </p>
               <div class="mb-3">
                 <span class="tag">Python</span>
@@ -409,8 +392,56 @@
                 <span class="tag">REST</span>
                 <span class="tag">Automation</span>
               </div>
-              <div class="d-flex gap-2">
+              <div class="d-flex gap-2 project-actions">
                 <a class="btn btn-outline-glow btn-sm" href="https://github.com/SWE-SAM/software-engineering-case-studies/blob/main/animal-vision.md" target="_blank" rel="noopener">
+                  <i class="bi bi-file-earmark-text me-1"></i> Case study
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Collaborative inventory project -->
+        <div class="col-md-6 col-lg-4">
+          <div class="card-glass h-100 overflow-hidden project-card">
+            <div class="case-visual" aria-label="Illustrative project workflow"><small>Collaborative project</small><i class="bi bi-boxes" aria-hidden="true"></i><span class="case-flow">Stock → Orders → Invoices</span></div>
+            <div class="p-4">
+              <h3 class="h5 mb-2">Inventory Management System</h3>
+              <p class="muted mb-3">
+                Collaborative inventory prototype for multi-branch stock, order tracking, dashboards and PDF invoices. My contributions focused on invoice and dashboard work.
+              </p>
+              <div class="mb-3">
+                <span class="tag">Laravel</span>
+                <span class="tag">PHP</span>
+                <span class="tag">SQL</span>
+                <span class="tag">Bootstrap</span>
+              </div>
+              <div class="d-flex gap-2 project-actions">
+                <a class="btn btn-outline-glow btn-sm" href="https://github.com/SWE-SAM/software-engineering-case-studies/blob/main/inventory-management.md" target="_blank" rel="noopener">
+                  <i class="bi bi-file-earmark-text me-1"></i> Case study
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Collaborative complaint project -->
+        <div class="col-md-6 col-lg-4">
+          <div class="card-glass h-100 overflow-hidden project-card">
+            <div class="case-visual" aria-label="Illustrative project workflow"><small>Collaborative project</small><i class="bi bi-diagram-3" aria-hidden="true"></i><span class="case-flow">Record → Assign → Review</span></div>
+            <div class="p-4">
+              <h3 class="h5 mb-2">Complaint Management System (BaaS)</h3>
+              <p class="muted mb-3">
+                Collaborative software architecture prototype for recording, assigning and reviewing complaints. Built around React, Remix and Firebase.
+              </p>
+              <div class="mb-3">
+                <span class="tag">React</span>
+                <span class="tag">JavaScript</span>
+                <span class="tag">Firebase SDK</span>
+                <span class="tag">Remix</span>
+              </div>
+              <div class="d-flex gap-2 project-actions">
+                <a class="btn btn-outline-glow btn-sm" href="https://github.com/SWE-SAM/software-engineering-case-studies/blob/main/complaint-management.md" target="_blank" rel="noopener">
                   <i class="bi bi-file-earmark-text me-1"></i> Case study
                 </a>
               </div>
@@ -432,9 +463,7 @@
   <section id="experience" class="section">
     <div class="container">
       <h2 class="section-title">Experience</h2>
-      <p class="section-subtitle">
-        
-      </p>
+      <p class="section-subtitle">Industry experience and collaboration projects, including the work I contributed directly.</p>
 
       <div class="row g-4 mt-2">
 
@@ -443,7 +472,7 @@
           <div class="card-glass p-4 h-100">
             <div class="d-flex justify-content-between flex-wrap gap-2">
               <div>
-                <h3 class="h5 mb-1">Full-stack Collaboration Project</h3>
+                <h3 class="h5 mb-1">Full-stack software project</h3>
                 <div class="muted">Elanco • Jan 2025 – Mar 2025</div>
               </div>
               <span class="pill"><i class="bi bi-geo-alt"></i> Sheffield, UK</span>
@@ -452,10 +481,10 @@
             <div class="divider"></div>
 
             <ul class="mb-0">
-              <li class="mb-2">Worked on a full-stack web app using <strong>Flask</strong> (REST APIs) and <strong>React</strong>, focusing on integration and data handling.</li>
-              <li class="mb-2">Built Python automation scripts integrating AI models/APIs to streamline workflows.</li>
-              <li class="mb-2">Deployed to <strong>Azure</strong> and collaborated via Jira in an Agile team (sprints, stand-ups, retros).</li>
-              <li class="mb-0">Wrote unit tests to reduce regressions and increase reliability.</li>
+              <li class="mb-2">Developed parts of a full-stack AI-integrated web application using <strong>Python, Flask REST APIs and React</strong> in an industry collaboration.</li>
+              <li class="mb-2">Worked on Python automation and integration with Azure Custom Vision.</li>
+              <li class="mb-2">Contributed to <strong>Azure</strong> deployment and worked in an Agile team using Jira.</li>
+              <li class="mb-0">Wrote unit tests to check functionality and reduce regressions.</li>
             </ul>
           </div>
         </div>
@@ -465,7 +494,7 @@
           <div class="card-glass p-4 h-100">
             <div class="d-flex justify-content-between flex-wrap gap-2">
               <div>
-                <h3 class="h5 mb-1">Software Intern</h3>
+                <h3 class="h5 mb-1">Software development intern</h3>
                 <div class="muted">Pro Check-Up • Mar 2023 – Aug 2023</div>
               </div>
               <span class="pill"><i class="bi bi-geo-alt"></i> London, UK</span>
@@ -474,10 +503,10 @@
             <div class="divider"></div>
 
             <ul class="mb-0">
-              <li class="mb-2">Built a Python-based search system to improve database query and retrieval workflows.</li>
-              <li class="mb-2">Profiled and debugged performance bottlenecks; improved reliability and responsiveness.</li>
-              <li class="mb-2">Automated extraction from dynamic + static pages with <strong>Selenium</strong> and <strong>BeautifulSoup</strong>.</li>
-              <li class="mb-0">Worked with <strong>PostgreSQL</strong> for storage, indexing, and query optimization.</li>
+              <li class="mb-2">Built a <strong>Python</strong>-based search system and worked on database query and retrieval workflows.</li>
+              <li class="mb-2">Profiled and debugged performance bottlenecks, with a focus on reliability and responsiveness.</li>
+              <li class="mb-2">Automated data extraction from web pages using <strong>Selenium</strong>.</li>
+              <li class="mb-0">Worked with <strong>PostgreSQL</strong> schemas, indexing and query optimisation.</li>
             </ul>
           </div>
         </div>
@@ -490,14 +519,12 @@
   <section id="skills" class="section">
     <div class="container">
       <h2 class="section-title">Skills</h2>
-      <p class="section-subtitle">
-        
-      </p>
+      <p class="section-subtitle">Technologies I have used in projects and academic work, grouped by area.</p>
 
       <div class="row g-4 mt-2">
-        <div class="col-md-6 col-lg-3">
+        <div class="col-md-6 col-lg-4">
           <div class="card-glass p-4 h-100">
-            <h3 class="h6 mb-3">Languages</h3>
+            <h3 class="h6 mb-3">Programming languages</h3>
             <div>
               <span class="tag">Python</span>
               <span class="tag">JavaScript</span>
@@ -509,46 +536,73 @@
           </div>
         </div>
 
-        <div class="col-md-6 col-lg-3">
+        <div class="col-md-6 col-lg-4">
           <div class="card-glass p-4 h-100">
-            <h3 class="h6 mb-3">Frameworks</h3>
+            <h3 class="h6 mb-3">Applied AI and machine learning</h3>
+            <div>
+              <span class="tag">PyTorch</span>
+              <span class="tag">scikit-learn</span>
+              <span class="tag">NumPy</span>
+              <span class="tag">pandas</span>
+              <span class="tag">JAX</span>
+              <span class="tag">NLP</span>
+              <span class="tag">Model evaluation</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="card-glass p-4 h-100">
+            <h3 class="h6 mb-3">Web development and APIs</h3>
             <div>
               <span class="tag">FastAPI</span>
               <span class="tag">Flask</span>
               <span class="tag">React</span>
               <span class="tag">Laravel</span>
               <span class="tag">Node.js</span>
+              <span class="tag">REST APIs</span>
               <span class="tag">Bootstrap</span>
             </div>
           </div>
         </div>
 
-        <div class="col-md-6 col-lg-3">
+        <div class="col-md-6 col-lg-4">
           <div class="card-glass p-4 h-100">
-            <h3 class="h6 mb-3">Databases</h3>
+            <h3 class="h6 mb-3">Data and automation</h3>
             <div>
               <span class="tag">PostgreSQL</span>
               <span class="tag">MySQL</span>
               <span class="tag">SQL Server</span>
+              <span class="tag">Selenium</span>
             </div>
           </div>
         </div>
 
-        <div class="col-md-6 col-lg-3">
+        <div class="col-md-6 col-lg-4">
           <div class="card-glass p-4 h-100">
-            <h3 class="h6 mb-3">Tools</h3>
+            <h3 class="h6 mb-3">Engineering and cloud</h3>
             <div>
               <span class="tag">Git</span>
               <span class="tag">Azure</span>
-              <span class="tag">Selenium</span>
-              <span class="tag">REST APIs</span>
-              <span class="tag">Unit Testing</span>
-              <span class="tag">Agile</span>
-			  <span class="tag">Jira</span>
-			  <span class="tag">Postman</span>
+              <span class="tag">Unit testing</span>
+              <span class="tag">Agile/Scrum</span>
+              <span class="tag">Jira</span>
+              <span class="tag">Postman</span>
             </div>
           </div>
         </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="card-glass p-4 h-100">
+            <h3 class="h6 mb-3">Security (academic focus)</h3>
+            <div>
+              <span class="tag">Cyber threat hunting</span>
+              <span class="tag">Digital forensic analysis</span>
+              <span class="tag">Security fundamentals</span>
+            </div>
+          </div>
+        </div>
+
       </div>
 
     </div>
@@ -558,9 +612,7 @@
   <section id="education" class="section">
     <div class="container">
       <h2 class="section-title">Education</h2>
-      <p class="section-subtitle">
-        
-      </p>
+      <p class="section-subtitle">Computer science and software engineering, followed by postgraduate study in AI and cybersecurity.</p>
 
       <div class="row g-4 mt-2">
         <div class="col-lg-6">
@@ -568,16 +620,16 @@
             <h3 class="h5 mb-1">MSc Cybersecurity and Artificial Intelligence</h3>
             <div class="muted">University of Sheffield, UK | In progress</div>
             <div class="divider"></div>
-            <p class="muted mb-0">Machine learning, text processing, cyber threat hunting and security fundamentals.</p>
+            <p class="muted mb-0">Current study covers machine learning, text processing, cyber threat hunting and security fundamentals, with practical work in regression, classification and digital evidence analysis.</p>
           </div>
         </div>
 
         <div class="col-lg-6">
           <div class="card-glass p-4 h-100">
             <h3 class="h5 mb-1">BEng Computer Science (Software Engineering)</h3>
-            <div class="muted">University of Sheffield, UK | Achieved 2:1</div>
+            <div class="muted">University of Sheffield, UK | Upper second-class honours (2:1)</div>
             <div class="divider"></div>
-            <p class="muted mb-0">Undergraduate dissertation: AI-assisted job matching using semantic NLP and full-stack development.</p>
+            <p class="muted mb-0">Undergraduate dissertation: developed an AI-assisted job-matching prototype using semantic NLP, React and FastAPI.</p>
           </div>
         </div>
 
@@ -598,14 +650,13 @@
   <section id="contact" class="section">
     <div class="container">
       <h2 class="section-title">Contact</h2>
-      <p class="section-subtitle">
-        
-      </p>
+      <p class="section-subtitle">I’m happy to discuss graduate and junior opportunities, projects or technical questions.</p>
 
       <div class="row g-4 mt-2">
         <div class="col-lg-6">
-          <div class="card-glass p-4 h-100">
-            <h3 class="h6 mb-3">Email</h3>
+          <div class="card-glass p-4 h-100 contact-card">
+            <h3 class="h5 mb-2">Get in touch</h3>
+            <p class="muted mb-3">Email me directly or find me on GitHub and LinkedIn.</p>
             <p class="muted mb-3">
               <a class="small-link" href="mailto:officialsamtran@hotmail.com">officialsamtran@hotmail.com</a>
             </p>
@@ -619,33 +670,26 @@
                 <i class="bi bi-linkedin me-1"></i> LinkedIn
               </a>
               <a class="btn btn-outline-glow btn-sm" href="/assets/download/resume-web.pdf" target="_blank" rel="noopener">
-                <i class="bi bi-file-earmark-text me-1"></i> Resume
+                <i class="bi bi-file-earmark-text me-1"></i> View CV
               </a>
             </div>
-
-            <div class="divider"></div>
-
-            <p class="muted mb-0">
-              
-            </p>
           </div>
         </div>
 
         <div class="col-lg-6">
-          <div class="card-glass p-4 h-100">
-            <h3 class="h6 mb-3"> Contact Form</h3>
-            <p class="muted mb-3"></p>
+          <div class="card-glass p-4 h-100 contact-card">
+            <h3 class="h5 mb-2">Send a message</h3>
+            <p class="muted mb-3">This form uses Formspree. For direct contact, use the email address in my contact details.</p>
 
-            <!-- Replace action with your real Formspree endpoint if you want -->
             <form action="https://formspree.io/f/xrbpzkwz" method="POST">
               <div class="row g-3">
                 <div class="col-md-6">
                   <label class="form-label muted" for="name">Name</label>
-                  <input class="form-control" id="name" name="name" type="text" required>
+                  <input class="form-control" id="name" name="name" type="text" autocomplete="name" required>
                 </div>
                 <div class="col-md-6">
                   <label class="form-label muted" for="email">Email</label>
-                  <input class="form-control" id="email" name="email" type="email" required>
+                  <input class="form-control" id="email" name="email" type="email" autocomplete="email" required>
                 </div>
                 <div class="col-12">
                   <label class="form-label muted" for="subject">Subject</label>
@@ -675,7 +719,7 @@
       <div class="muted">© <span id="year"></span> Sam Tran</div>
       <div class="d-flex gap-3">
         <a class="small-link" href="#top">Back to top</a>
-        <a class="small-link" href="/assets/download/resume-web.pdf" target="_blank" rel="noopener">Resume</a>
+        <a class="small-link" href="/assets/download/resume-web.pdf" target="_blank" rel="noopener">CV</a>
       </div>
     </div>
   </footer>
