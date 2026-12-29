@@ -168,6 +168,23 @@
       background: rgba(255,255,255,.10);
       margin: 1.2rem 0;
     }
+
+    .case-visual {
+      min-height: 174px;
+      padding: 22px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      gap: 10px;
+      text-align: center;
+      background: radial-gradient(ellipse at 50% 0%, rgba(182,54,255,.24), transparent 78%), #101524;
+      color: #f1ebfb;
+      border-bottom: 1px solid rgba(255,255,255,.12);
+    }
+    .case-visual i { font-size: 28px; color: #d8b5ff; }
+    .case-visual .case-flow { font-size: .83rem; color: #e5d6f5; }
+    .case-visual small { text-transform: uppercase; letter-spacing: .12em; font-size: .68rem; color: #d1b4ec; }
   </style>
 </head>
 
@@ -254,7 +271,7 @@
           <div class="card-glass p-4">
             <h2 class="h5 mb-3">Quick Facts</h2>
             <ul class="list-unstyled mb-0">
-              <li class="mb-2"><i class="bi bi-check2-circle me-2"></i> Full-stack: Flask, React, Laravel</li>
+              <li class="mb-2"><i class="bi bi-check2-circle me-2"></i> Full-stack: FastAPI, Flask, React, Laravel</li>
               <li class="mb-2"><i class="bi bi-check2-circle me-2"></i> Automation: Python, Selenium</li>
               <li class="mb-2"><i class="bi bi-check2-circle me-2"></i> Databases: PostgreSQL / MySQL / SQL Server</li>
               <li class="mb-2"><i class="bi bi-check2-circle me-2"></i> Tools: Git, Azure, Testing</li>
@@ -309,11 +326,11 @@
         <div class="col-md-6 col-lg-4">
           <div class="card-glass h-100 overflow-hidden">
             <!-- Replace image path with yours (optional) -->
-            <img class="project-img" src="assets/images/portfolio/inventory.png" alt="Inventory Management System preview">
+            <div class="case-visual" aria-label="Illustrative project workflow"><small>Collaborative project</small><i class="bi bi-boxes" aria-hidden="true"></i><span class="case-flow">Stock → Orders → Invoices</span></div>
             <div class="p-4">
               <h3 class="h5 mb-2">Inventory Management System</h3>
               <p class="muted mb-3">
-                Full-stack inventory + order tracking with authentication and database-backed reporting.
+                Collaborative inventory prototype with order tracking, dashboards and PDF invoices.
               </p>
               <div class="mb-3">
                 <span class="tag">Laravel</span>
@@ -322,8 +339,8 @@
                 <span class="tag">Bootstrap</span>
               </div>
               <div class="d-flex gap-2">
-                <a class="btn btn-outline-glow btn-sm" href="https://github.com/JianFGO/Inventory-Management-System" target="_blank" rel="noopener">
-                  <i class="bi bi-github me-1"></i> Code
+                <a class="btn btn-outline-glow btn-sm" href="https://github.com/SWE-SAM/software-engineering-case-studies/blob/main/inventory-management.md" target="_blank" rel="noopener">
+                  <i class="bi bi-file-earmark-text me-1"></i> Case study
                 </a>
                 <!-- Add a live demo link if you have one -->
                 <!-- <a class="btn btn-accent btn-sm" href="https://your-demo-link" target="_blank" rel="noopener">
@@ -337,11 +354,11 @@
         <!-- Project 2 -->
         <div class="col-md-6 col-lg-4">
           <div class="card-glass h-100 overflow-hidden">
-            <img class="project-img" src="assets/images/portfolio/cms.jpg" alt="CMS preview">
+            <div class="case-visual" aria-label="Illustrative project workflow"><small>Collaborative project</small><i class="bi bi-diagram-3" aria-hidden="true"></i><span class="case-flow">Record → Assign → Review</span></div>
             <div class="p-4">
               <h3 class="h5 mb-2">Complaint Management System (BaaS)</h3>
               <p class="muted mb-3">
-                React application with primary features for managing customer complaints, backed by a Firebase SDK BaaS. Project for demonstrating software architecture and design patterns.
+                Collaborative software architecture prototype for complaint recording, assignment and review using React and Firebase.
               </p>
               <div class="mb-3">
                 <span class="tag">React</span>
@@ -350,8 +367,8 @@
                 <span class="tag">Node.JS</span>
               </div>
               <div class="d-flex gap-2">
-                <a class="btn btn-outline-glow btn-sm" href="https://github.com/SWE-SAM/Complaint-Management-System" target="_blank" rel="noopener">
-                  <i class="bi bi-github me-1"></i> Code
+                <a class="btn btn-outline-glow btn-sm" href="https://github.com/SWE-SAM/software-engineering-case-studies/blob/main/complaint-management.md" target="_blank" rel="noopener">
+                  <i class="bi bi-file-earmark-text me-1"></i> Case study
                 </a>
               </div>
             </div>
@@ -361,11 +378,11 @@
         <!-- Project 3 -->
         <div class="col-md-6 col-lg-4">
           <div class="card-glass h-100 overflow-hidden">
-            <img class="project-img" src="assets/images/portfolio/animalai.png" alt="Animal Vision AI preview">
+            <div class="case-visual" aria-label="Illustrative project workflow"><small>Collaborative project</small><i class="bi bi-image" aria-hidden="true"></i><span class="case-flow">Upload → Classify → Display</span></div>
             <div class="p-4">
               <h3 class="h5 mb-2">Animal Vision AI (API Integration)</h3>
               <p class="muted mb-3">
-                Integrated a vision API into a workflow to classify/analyze images and return structured results.
+                Collaborative vision API integration prototype to upload, classify and display image results. Not a diagnostic tool.
               </p>
               <div class="mb-3">
                 <span class="tag">Python</span>
@@ -374,8 +391,8 @@
                 <span class="tag">Automation</span>
               </div>
               <div class="d-flex gap-2">
-                <a class="btn btn-outline-glow btn-sm" href="https://github.com/SWE-SAM/animal-vision-ai" target="_blank" rel="noopener">
-                  <i class="bi bi-github me-1"></i> Code
+                <a class="btn btn-outline-glow btn-sm" href="https://github.com/SWE-SAM/software-engineering-case-studies/blob/main/animal-vision.md" target="_blank" rel="noopener">
+                  <i class="bi bi-file-earmark-text me-1"></i> Case study
                 </a>
               </div>
             </div>
@@ -407,10 +424,10 @@
           <div class="card-glass p-4 h-100">
             <div class="d-flex justify-content-between flex-wrap gap-2">
               <div>
-                <h3 class="h5 mb-1">Full-Stack Developer</h3>
+                <h3 class="h5 mb-1">Full-stack Collaboration Project</h3>
                 <div class="muted">Elanco • Jan 2025 – Mar 2025</div>
               </div>
-              <span class="pill"><i class="bi bi-geo-alt"></i> London, UK</span>
+              <span class="pill"><i class="bi bi-geo-alt"></i> Sheffield, UK</span>
             </div>
 
             <div class="divider"></div>
@@ -477,6 +494,7 @@
           <div class="card-glass p-4 h-100">
             <h3 class="h6 mb-3">Frameworks</h3>
             <div>
+              <span class="tag">FastAPI</span>
               <span class="tag">Flask</span>
               <span class="tag">React</span>
               <span class="tag">Laravel</span>
