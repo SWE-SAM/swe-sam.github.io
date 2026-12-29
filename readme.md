@@ -1,78 +1,17 @@
-# Sam Tran — Portfolio
+# Sam Tran | Software Engineering Portfolio
 
-This repository hosts my personal software engineering portfolio, built as a lightweight static site and deployed via **GitHub Pages**.
+Personal portfolio hosted on [GitHub Pages](https://swe-sam.github.io/). I am a Software Engineering graduate (2:1) currently pursuing an MSc in Cybersecurity and Artificial Intelligence at the University of Sheffield.
 
-## 🌐 Live Site
-👉 https://swe-sam.github.io
+## Featured project
 
-## 📄 What’s Inside
-- Overview of my background as a **Software Engineering student**
-- Selected **projects** (full-stack, automation, databases, AI integrations)
-- **Experience** from internships and real-world projects
-- Downloadable **resume (PDF)**
-- Contact links (GitHub, LinkedIn, email)
+- [AI Job Matching Platform](https://github.com/SWE-SAM/ai-job-matching-platform) – an undergraduate dissertation prototype using React, FastAPI and semantic similarity to rank job listings against CV text.
 
-## 🛠 Tech Stack
-- **Frontend:** HTML, CSS, Bootstrap
-- **Hosting:** GitHub Pages
-- **Version Control:** Git
+## Site contents
 
+Projects, technical skills, industry collaboration and internship experience, education, and contact links.
 
-## 🔄 Updates
-This portfolio is actively maintained as I complete new projects and gain further industry experience.
+## Development
 
----
+This is a static HTML/CSS/JavaScript site using Bootstrap. Open index.html in a browser or serve the folder with python -m http.server 8000. GitHub Pages publishes the main branch.
 
-© Sam Tran
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+© Sam Tran.
